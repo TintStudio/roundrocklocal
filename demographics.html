@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="description" content="Round Rock, Texas.">
+    
+    <meta name="keywords" content="Round Rock, Texas">
+
+    <meta name="robots" content="index, follow">
+      <link rel="icon" href="logo.png" type="image/x-icon">
+<title>Round Rock, Texas.</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        .bg-custom {
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+        }
+        .heading h1 {
+            color: #000000;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+            background: #f0f0f0;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+        .intro p {
+            color: #333;
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .sub-section {
+            background: #f9f9f9;
+            border-radius: 8px;
+            padding: 15px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+        .sub-section h3 {
+            color: #2a5298;
+            text-align: center;
+        }
+        .sub-section p {
+            color: #666;
+        }
+        .footer {
+            color: #e0e0e0;
+        }
+        .footer a {
+            transition: color 0.3s ease;
+        }
+        .footer a:hover {
+            color: #ffffff;
+        }
+        .map-embed iframe {
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            width: 1100px;
+            height: 450px;
+        }
+        .toc {
+            background: #f0f0f0;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+        .toc ul {
+            list-style: none;
+            padding: 0;
+        }
+        .toc ul li {
+            margin: 10px 0;
+        }
+        .toc ul li a {
+            text-decoration: none;
+            color: #2a5298;
+            font-weight: bold;
+        }
+        .toc ul li a:hover {
+            text-decoration: underline;
+        }
+        .faq-item {
+            margin: 10px 0;
+        }
+        .faq-question {
+            cursor: pointer;
+            padding: 10px;
+            background: #f0f0f0;
+            border-radius: 5px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .faq-answer {
+            display: none;
+            padding: 10px;
+            background: #ffffff;
+            border-radius: 5px;
+            margin-top: 5px;
+        }
+        .faq-open .faq-answer {
+            display: block;
+        }
+        .upper-menu {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 20px;
+            background: #ffffff;
+        }
+        .brand-name {
+            color: black;
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+        .menu-links {
+            display: flex;
+            align-items: center;
+        }
+        .menu-links a {
+            color: black;
+            margin-left: 15px;
+            text-decoration: none;
+            padding: 5px 10px;
+        }
+        .menu-links a:hover {
+            text-decoration: underline;
+        }
+        .menu-links .contact-btn {
+            background-color: #ffc107;
+            color: white;
+            border: none;
+            padding: 5px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        .menu-links .contact-btn:hover {
+            background-color: #ffca28;
+            text-decoration: none;
+        }
+        .dropdown {
+            position: relative;
+            display: inline-block;
+        }
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            background-color: #f9f9f9;
+            min-width: 160px;
+            box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+            z-index: 1;
+        }
+        .dropdown:hover .dropdown-content {
+            display: block;
+        }
+        .dropdown-content a {
+            color: black;
+            padding: 12px 16px;
+            text-decoration: none;
+            display: block;
+        }
+        .dropdown-content a:hover {
+            background-color: #ddd;
+        }
+        .full-section {
+            width: 100%;
+            padding: 15px;
+            text-align: center;
+        }
+        .banner-container {
+  width: 100%;
+  height: auto;
+  text-align: center;
+}
+
+.banner-image {
+  width: 100%;
+  height: auto;
+  max-height: 400px; /* Adjust the height as needed */
+  object-fit: cover; /* Ensures the image covers the area */
+}
+
+    </style>
+
+</head>
+<body class="bg-gray-100 text-gray-900 smooth-scroll">
+  <!-- Navbar (Non-Sticky) -->
+    <div class="upper-menu">
+    <div class="brand-name">
+    </div>
+    <div class="menu-links">
+        <a href="index.html">Home</a>
+        <a href="zipcodes.html">Zipcodes</a>
+   <a href="weather.html">Weather</a>
+        <a href="history.html">History</a>
+        <a href="geography.html">Geography</a>
+        <a href="demographics.html">Demographics</a>
+   <a href="economy.html">Economy</a>
+        <a href="sports.html">Sports</a>
+         <a href="media.html">Media</a>
+   <a href="infrastructuer.html">Infrastructuer</a>
+        <a href="sister-cities.html">Sister Cities</a>
+        <div class="dropdown">
+            <a href="notablepeople.html" class="dropbtn">Notable People</a>
+    
+        </div>
+    </div>
+</div>
+
+
+
+
+  <!-- Hero Section -->
+       <section id="home" class="bg-cover bg-center h-96" style="background-image: url('')">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-white bg-black bg-opacity-50 p-4 rounded-lg">
+<h1 class="text-3xl sm:text-4xl md:text-5xl font-bold mb-3">Round Rock, Texas Demographics and Population Growth</h1>
+      
+    </div>
+  </section>
+ <section style="display: flex; justify-content: center; align-items: center;  background: #f9f9f9;">
+  <img src="roundrockhistory.png" alt="Round Rock Texas Banner" 
+       style="max-width: 100%; height: 300; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.2);">
+</section>
+ <section id="introduction" class="py-20 bg-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+
+    <p class="text-gray-800 mb-4">
+    Round Rock, Texas, has transformed from a modest agricultural settlement into one of the most dynamic suburban cities in Central Texas. Today, it is not only a bedroom community for Austin but also a thriving hub of business, culture, and family life. The city’s story is written in its numbers—population trends, household structures, income, and diversity—all of which paint a picture of a rapidly evolving community.
+  </p>
+</div>
+
+</section>
+
+
+      <!-- Content with Images Section -->
+  <section id="content-images" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="w-full p-6">
+
+
+    <h3 class="text-2xl font-semibold mb-4">Population Growth Over Time</h3>
+    <p class="text-gray-800 mb-4">
+    Round Rock’s population growth reflects broader trends in Central Texas, from rural farming roots to suburban expansion and high-tech development.
+  </p>
+  <ul>
+    <li><strong>Late 19th–Mid 20th Century:</strong> The population grew slowly, from 628 in 1880 to 1,683 in 1950, during a time when cotton farming and ranching were the backbone of the economy.</li>
+    <li><strong>The 1980s Boom:</strong> Suburbanization and Austin’s rise drove Round Rock’s numbers upward—from 2,811 (1970) to 12,740 (1980), and then to 30,923 (1990).</li>
+    <li><strong>Tech & Suburban Expansion:</strong> The arrival of Dell Technologies in 1996 supercharged growth. The population rose to 61,136 (2000), 99,887 (2010), and 119,468 (2020).</li>
+    <li><strong>Recent Estimates:</strong> By 2022, the city’s population reached an estimated <em>126,697</em>, with some sources citing over <em>130,000 residents</em>.</li>
+  </ul>
+    <p class="text-gray-800 mb-4"><em>Takeaway:</em> The combination of tech jobs, suburban housing development, and highway access along I-35 made Round Rock one of the fastest-growing mid-sized cities in Texas.</p>
+
+   <h3 class="text-2xl font-semibold mb-4">Racial and Ethnic Composition</h3>
+    <p class="text-gray-800 mb-4">Like much of Central Texas, Round Rock has become significantly more diverse over the past few decades. Between 2000 and 2020, major demographic shifts occurred:</p>
+  <ul>
+    <li><strong>Non-Hispanic White:</strong> Declined from 65.6% → 46.9%</li>
+    <li><strong>Hispanic/Latino (any race):</strong> Increased from 22.1% → 29.9%</li>
+    <li><strong>Asian (Non-Hispanic):</strong> Grew from 2.8% → 8.1%</li>
+    <li><strong>Black/African American (Non-Hispanic):</strong> Increased from 7.5% → 9.7%</li>
+    <li><strong>Multiracial (Non-Hispanic):</strong> Rose from 1.5% → 4.4%</li>
+  </ul>
+    <p class="text-gray-800 mb-4"><em>Takeaway:</em> Round Rock is now a truly multicultural city, where residents bring a mix of traditions, cuisines, and languages that enrich community life.</p>
+
+   <h3 class="text-2xl font-semibold mb-4">Households, Families, and Housing</h3>
+    <p class="text-gray-800 mb-4">According to the <strong>2020 Census</strong>, Round Rock had:</p>
+  <ul>
+    <li><strong>Population:</strong> 119,468</li>
+    <li><strong>Households:</strong> 41,896</li>
+    <li><strong>Families:</strong> 29,962</li>
+    <li><strong>Housing Units:</strong> 42,580</li>
+    <li><strong>Owner-Occupied Homes:</strong> 32,338 (≈ 77%)</li>
+    <li><strong>Median Home Value:</strong> $172,500</li>
+    <li><strong>Children Under 18 in Household:</strong> 29.7%</li>
+    <li><strong>Married-Couple Households:</strong> 60.5%</li>
+    <li><strong>Non-family Households:</strong> 24.4%</li>
+    <li><strong>Average Household Size:</strong> 2.87</li>
+    <li><strong>Average Family Size:</strong> 3.29</li>
+  </ul>
+    <p class="text-gray-800 mb-4"><em>Takeaway:</em> Round Rock is strongly family-oriented, with high owner-occupancy rates and a focus on suburban living. Large households are common, and housing demand continues to push development outward.</p>
+
+   <h3 class="text-2xl font-semibold mb-4">Age Structure</h3>
+    <p class="text-gray-800 mb-4">Round Rock is a <strong>young and growing city</strong>, with a strong working-age population and a large number of children.</p>
+  <ul>
+    <li><strong>Under 18:</strong> 31.9%</li>
+    <li><strong>18–24:</strong> 8.5%</li>
+    <li><strong>25–44:</strong> 38.8%</li>
+    <li><strong>45–64:</strong> 16.3%</li>
+    <li><strong>65+:</strong> 4.5%</li>
+    <li><strong>Median Age:</strong> 32</li>
+  </ul>
+    <p class="text-gray-800 mb-4"><em>Takeaway:</em> With nearly one-third of residents under 18 and a median age of just 32, Round Rock is a family-heavy, youthful community—fueling strong demand for schools, parks, and youth services.</p>
+
+   <h3 class="text-2xl font-semibold mb-4">Income and Employment</h3>
+    <p class="text-gray-800 mb-4">Round Rock’s economic profile reflects a blend of <strong>high-tech employers</strong>, healthcare, education, retail, and professional services.</p>
+  <ul>
+    <li><strong>Per Capita Income (2020):</strong> $30,605</li>
+    <li><strong>Household Median Income (est.):</strong> Above $80,000, reflecting a solid middle-class base.</li>
+    <li><strong>Major Employers:</strong> Dell Technologies, Seton Medical Center, Round Rock ISD, Texas State University–Round Rock, Emerson Process Management, IKEA, and Round Rock Premium Outlets.</li>
+  </ul>
+    <p class="text-gray-800 mb-4"><em>Takeaway:</em> The city benefits from its dual identity as both a suburban community and an independent job center within the Austin metro.</p>
+
+   <h3 class="text-2xl font-semibold mb-4">Education and Workforce</h3>
+    <p class="text-gray-800 mb-4">
+    Education has been a cornerstone of Round Rock’s demographic appeal. The <strong>Round Rock Independent School District (RRISD)</strong> is highly rated and attracts families from across Texas. Additionally, the presence of <strong>Texas State University’s Round Rock campus</strong> ensures a steady pipeline of students, professionals, and researchers in fields like healthcare, business, and technology.
+  </p>
+
+   <h3 class="text-2xl font-semibold mb-4">Cultural and Community Life</h3>
+    <p class="text-gray-800 mb-4">
+    Round Rock’s demographics directly influence its cultural vibrancy. A diverse population supports a mix of <strong>multilingual programs, international cuisine, and community festivals</strong>. The city’s younger age profile means recreational sports, youth programs, and family-friendly amenities are central to community life. At the same time, its increasing diversity fosters inclusivity and cultural exchange, making Round Rock both modern and welcoming.
+  </p>
+
+   <h3 class="text-2xl font-semibold mb-4">What the Demographics Mean for Round Rock’s Future</h3>
+  <ul>
+    <li><strong>Housing Demand Will Stay High:</strong> Strong population growth and family-oriented households will keep pressure on real estate markets.</li>
+    <li><strong>Education Services Must Expand:</strong> With nearly one-third of the population under 18, schools and youth programs will need continuous investment.</li>
+    <li><strong>Diversity Brings Opportunity:</strong> Multicultural growth supports international business, cultural tourism, and inclusive policies.</li>
+    <li><strong>Workforce Strength:</strong> A large 25–44 age group ensures that Round Rock remains attractive to employers in tech, healthcare, and education.</li>
+    <li><strong>Sustainability and Infrastructure:</strong> As growth continues, city leaders will face challenges in traffic, housing affordability, and green space preservation.</li>
+  </ul>
+
+   <h3 class="text-2xl font-semibold mb-4">Conclusion</h3>
+    <p class="text-gray-800 mb-4">
+    Round Rock, Texas, is no longer just Austin’s northern neighbor—it is a thriving, diverse, and self-sustaining city in its own right. Its population growth, youthful age structure, family orientation, and increasing cultural diversity make it a magnet for both families and businesses. With continued planning and investment, Round Rock is poised to remain one of the most desirable and dynamic communities in Central Texas.
+  </p>
+
+  
+        </div>
+      
+      </div>
+
+      
+
+</div>
+</section>
+
+
+
+<section style="font-family: Arial, sans-serif; color:#1a1a1a; line-height:1.5; margin:24px 0;">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="w-full p-6">
+  <h2 style="font-size:28px; margin:0 0 12px;">Round Rock, Texas – Demographics Overview</h2>
+  <p style="margin:0 0 18px;">Key population and demographics indicators compiled from U.S. Census data and the figures you provided. Percent changes are relative to the prior census year unless noted. Hispanic/Latino is treated as an ethnicity and may be of any race.</p>
+
+  <!-- TABLE 1: Historical Population -->
+  <h3 style="font-size:22px; margin:18px 0 8px;">Historical Population</h3>
+  <div style="overflow-x:auto;">
+    <table style="width:100%; border-collapse:collapse; font-size:14px;">
+      <thead>
+        <tr style="background:#f5f7fa;">
+          <th style="border:1px solid #e3e7ee; padding:10px; text-align:left;">Census Year</th>
+          <th style="border:1px solid #e3e7ee; padding:10px; text-align:right;">Population</th>
+          <th style="border:1px solid #e3e7ee; padding:10px; text-align:right;">% Change</th>
+          <th style="border:1px solid #e3e7ee; padding:10px; text-align:left;">Note</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td style="border:1px solid #e3e7ee; padding:10px;">1880</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">628</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">—</td><td style="border:1px solid #e3e7ee; padding:10px;">—</td></tr>
+        <tr style="background:#fcfcfd;"><td style="border:1px solid #e3e7ee; padding:10px;">1890</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">1,438</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">129.0%</td><td style="border:1px solid #e3e7ee; padding:10px;">—</td></tr>
+        <tr><td style="border:1px solid #e3e7ee; padding:10px;">1900</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">1,138</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">−20.9%</td><td style="border:1px solid #e3e7ee; padding:10px;">—</td></tr>
+        <tr style="background:#fcfcfd;"><td style="border:1px solid #e3e7ee; padding:10px;">1910</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">1,245</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">9.4%</td><td style="border:1px solid #e3e7ee; padding:10px;">—</td></tr>
+        <tr><td style="border:1px solid #e3e7ee; padding:10px;">1920</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">900</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">−27.7%</td><td style="border:1px solid #e3e7ee; padding:10px;">—</td></tr>
+        <tr style="background:#fcfcfd;"><td style="border:1px solid #e3e7ee; padding:10px;">1930</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">1,005</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">11.7%</td><td style="border:1px solid #e3e7ee; padding:10px;">—</td></tr>
+        <tr><td style="border:1px solid #e3e7ee; padding:10px;">1940</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">1,173</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">16.7%</td><td style="border:1px solid #e3e7ee; padding:10px;">—</td></tr>
+        <tr style="background:#fcfcfd;"><td style="border:1px solid #e3e7ee; padding:10px;">1950</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">1,683</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">43.5%</td><td style="border:1px solid #e3e7ee; padding:10px;">—</td></tr>
+        <tr><td style="border:1px solid #e3e7ee; padding:10px;">1960</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">2,458</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">46.0%</td><td style="border:1px solid #e3e7ee; padding:10px;">—</td></tr>
+        <tr style="background:#fcfcfd;"><td style="border:1px solid #e3e7ee; padding:10px;">1970</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">2,811</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">14.4%</td><td style="border:1px solid #e3e7ee; padding:10px;">—</td></tr>
+        <tr><td style="border:1px solid #e3e7ee; padding:10px;">1980</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">12,740</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">353.2%</td><td style="border:1px solid #e3e7ee; padding:10px;">—</td></tr>
+        <tr style="background:#fcfcfd;"><td style="border:1px solid #e3e7ee; padding:10px;">1990</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">30,923</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">142.7%</td><td style="border:1px solid #e3e7ee; padding:10px;">—</td></tr>
+        <tr><td style="border:1px solid #e3e7ee; padding:10px;">2000</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">61,136</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">97.7%</td><td style="border:1px solid #e3e7ee; padding:10px;">—</td></tr>
+        <tr style="background:#fcfcfd;"><td style="border:1px solid #e3e7ee; padding:10px;">2010</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">99,887</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">63.4%</td><td style="border:1px solid #e3e7ee; padding:10px;">—</td></tr>
+        <tr><td style="border:1px solid #e3e7ee; padding:10px;">2020</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">119,468</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">19.6%</td><td style="border:1px solid #e3e7ee; padding:10px;">—</td></tr>
+        <tr style="background:#fcfcfd;"><td style="border:1px solid #e3e7ee; padding:10px;">2022 (est.)</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">126,697</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">6.1%</td><td style="border:1px solid #e3e7ee; padding:10px;">Estimate</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- TABLE 2: Racial & Ethnic Composition -->
+  <h3 style="font-size:22px; margin:22px 0 8px;">Racial &amp; Ethnic Composition (2000–2020)</h3>
+  <div style="overflow-x:auto;">
+    <table style="width:100%; border-collapse:collapse; font-size:14px;">
+      <thead>
+        <tr style="background:#f5f7fa;">
+          <th style="border:1px solid #e3e7ee; padding:10px; text-align:left;">Race / Ethnicity</th>
+          <th style="border:1px solid #e3e7ee; padding:10px; text-align:right;">2000 Pop</th>
+          <th style="border:1px solid #e3e7ee; padding:10px; text-align:right;">2010 Pop</th>
+          <th style="border:1px solid #e3e7ee; padding:10px; text-align:right;">2020 Pop</th>
+          <th style="border:1px solid #e3e7ee; padding:10px; text-align:right;">2000 %</th>
+          <th style="border:1px solid #e3e7ee; padding:10px; text-align:right;">2010 %</th>
+          <th style="border:1px solid #e3e7ee; padding:10px; text-align:right;">2020 %</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td style="border:1px solid #e3e7ee; padding:10px;">White alone (Non-Hispanic)</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">40,113</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">53,924</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">56,027</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">65.61%</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">53.99%</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">46.90%</td></tr>
+        <tr style="background:#fcfcfd;"><td style="border:1px solid #e3e7ee; padding:10px;">Black or African American (Non-Hispanic)</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">4,560</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">9,254</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">11,552</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">7.46%</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">9.26%</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">9.67%</td></tr>
+        <tr><td style="border:1px solid #e3e7ee; padding:10px;">Asian (Non-Hispanic)</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">1,727</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">5,056</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">9,668</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">2.82%</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">5.06%</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">8.09%</td></tr>
+        <tr style="background:#fcfcfd;"><td style="border:1px solid #e3e7ee; padding:10px;">Hispanic or Latino (any race)</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">13,511</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">28,958</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">35,744</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">22.10%</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">28.99%</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">29.92%</td></tr>
+        <tr><td style="border:1px solid #e3e7ee; padding:10px;">Native American/Alaska Native (Non-Hispanic)</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">210</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">288</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">312</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">0.34%</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">0.29%</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">0.26%</td></tr>
+        <tr style="background:#fcfcfd;"><td style="border:1px solid #e3e7ee; padding:10px;">Pacific Islander (Non-Hispanic)</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">5</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">105</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">177</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">0.09%</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">0.11%</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">0.15%</td></tr>
+        <tr><td style="border:1px solid #e3e7ee; padding:10px;">Some Other Race (Non-Hispanic)</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">69</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">167</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">714</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">0.11%</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">0.17%</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">0.60%</td></tr>
+        <tr style="background:#fcfcfd;"><td style="border:1px solid #e3e7ee; padding:10px;">Multiracial (Non-Hispanic)</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">891</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">2,135</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">5,274</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">1.46%</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">2.14%</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">4.41%</td></tr>
+        <tr><td style="border:1px solid #e3e7ee; padding:10px; font-weight:bold;">Total</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right; font-weight:bold;">61,136</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right; font-weight:bold;">99,887</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right; font-weight:bold;">119,468</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right; font-weight:bold;">100%</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right; font-weight:bold;">100%</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right; font-weight:bold;">100%</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- TABLE 3: Household & Age Snapshot (2020) -->
+  <h3 style="font-size:22px; margin:22px 0 8px;">Household &amp; Age Snapshot (2020)</h3>
+  <div style="overflow-x:auto;">
+    <table style="width:100%; border-collapse:collapse; font-size:14px;">
+      <thead>
+        <tr style="background:#f5f7fa;">
+          <th style="border:1px solid #e3e7ee; padding:10px; text-align:left;">Indicator</th>
+          <th style="border:1px solid #e3e7ee; padding:10px; text-align:right;">Value</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td style="border:1px solid #e3e7ee; padding:10px;">Population</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">119,468</td></tr>
+        <tr style="background:#fcfcfd;"><td style="border:1px solid #e3e7ee; padding:10px;">Households</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">41,896</td></tr>
+        <tr><td style="border:1px solid #e3e7ee; padding:10px;">Families</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">29,962</td></tr>
+        <tr style="background:#fcfcfd;"><td style="border:1px solid #e3e7ee; padding:10px;">Housing Units</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">42,580</td></tr>
+        <tr><td style="border:1px solid #e3e7ee; padding:10px;">Owner-Occupied Units</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">32,338 (~77% of occupied)</td></tr>
+        <tr style="background:#fcfcfd;"><td style="border:1px solid #e3e7ee; padding:10px;">Median Home Value</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">$172,500</td></tr>
+        <tr><td style="border:1px solid #e3e7ee; padding:10px;">Avg. Household Size</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">2.87</td></tr>
+        <tr style="background:#fcfcfd;"><td style="border:1px solid #e3e7ee; padding:10px;">Avg. Family Size</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">3.29</td></tr>
+        <tr><td style="border:1px solid #e3e7ee; padding:10px;">Under 18</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">31.9%</td></tr>
+        <tr style="background:#fcfcfd;"><td style="border:1px solid #e3e7ee; padding:10px;">18–24</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">8.5%</td></tr>
+        <tr><td style="border:1px solid #e3e7ee; padding:10px;">25–44</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">38.8%</td></tr>
+        <tr style="background:#fcfcfd;"><td style="border:1px solid #e3e7ee; padding:10px;">45–64</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">16.3%</td></tr>
+        <tr><td style="border:1px solid #e3e7ee; padding:10px;">65+</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">4.5%</td></tr>
+        <tr style="background:#fcfcfd;"><td style="border:1px solid #e3e7ee; padding:10px;">Median Age</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">32</td></tr>
+        <tr><td style="border:1px solid #e3e7ee; padding:10px;">Per Capita Income</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">$30,605</td></tr>
+        <tr style="background:#fcfcfd;"><td style="border:1px solid #e3e7ee; padding:10px;">Sex Ratio (males per 100 females)</td><td style="border:1px solid #e3e7ee; padding:10px; text-align:right;">98.6</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p style="font-size:12px; color:#5b667a; margin-top:10px;">
+    Notes: Hispanic/Latino is an ethnicity that may be of any race. 2022 population is an estimate. “More than 130,000” cited by the Texas Demographic Center (date/context not specified).
+  </p>
+
+
+  </div>
+  </div>
+</section>
+
+  <!-- FAQs Section -->
+  <section id="faqs" class="py-20 bg-gray-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="space-y-6">
+ <!-- FAQs for Auto Detailing Services in Killeen, Texas -->
+<section class="faq-section space-y-4">
+<details>
+  <summary>What is Round Rock, Texas known for?</summary>
+  <div class="faq-content">
+    Round Rock is known for being the headquarters of Dell Technologies, its thriving economy, sports facilities, and the famous Round Rock Donuts.
+  </div>
+</details>
+
+<details>
+  <summary>Where is Round Rock located?</summary>
+  <div class="faq-content">
+    Round Rock is in Central Texas, about 15 miles north of downtown Austin.
+  </div>
+</details>
+
+<details>
+  <summary>How far is Round Rock from Austin?</summary>
+  <div class="faq-content">
+    Round Rock is approximately a 20–25 minute drive from Austin, depending on traffic.
+  </div>
+</details>
+
+<details>
+  <summary>What are the main zip codes in Round Rock?</summary>
+  <div class="faq-content">
+    Key Round Rock zip codes include 78664, 78665, 78680, 78681, 78682, and 78683.
+  </div>
+</details>
+
+<details>
+  <summary>What is the population of Round Rock?</summary>
+  <div class="faq-content">
+    As of 2022 estimates, Round Rock has a population of about 126,000 residents.
+  </div>
+</details>
+
+<details>
+  <summary>What type of climate does Round Rock have?</summary>
+  <div class="faq-content">
+    Round Rock has a humid subtropical climate with hot summers and mild winters.
+  </div>
+</details>
+
+<details>
+  <summary>What is the best time to visit Round Rock?</summary>
+  <div class="faq-content">
+    Spring (March–May) and fall (September–November) are the most comfortable times to visit.
+  </div>
+</details>
+
+<details>
+  <summary>Why is Round Rock called “Round Rock”?</summary>
+  <div class="faq-content">
+    The city was named after a large, round rock in Brushy Creek that served as a landmark for early settlers.
+  </div>
+</details>
+
+<details>
+  <summary>When was Round Rock founded?</summary>
+  <div class="faq-content">
+    Round Rock was established in 1851 and was originally called Brushy Creek.
+  </div>
+</details>
+
+<details>
+  <summary>What industries drive Round Rock’s economy?</summary>
+  <div class="faq-content">
+    Key industries include technology, manufacturing, healthcare, retail, and education.
+  </div>
+</details>
+
+<details>
+  <summary>Is Dell headquartered in Round Rock?</summary>
+  <div class="faq-content">
+    Yes, Dell Technologies has its global headquarters in Round Rock, employing thousands locally.
+  </div>
+</details>
+
+<details>
+  <summary>What are the largest shopping centers in Round Rock?</summary>
+  <div class="faq-content">
+    Popular centers include Round Rock Premium Outlets and La Frontera shopping district.
+  </div>
+</details>
+
+<details>
+  <summary>Why is Round Rock called the “Sports Capital of Texas”?</summary>
+  <div class="faq-content">
+    Round Rock has world-class sports facilities, including baseball, soccer, cricket, disc golf, and more.
+  </div>
+</details>
+
+<details>
+  <summary>What sports facilities are available in Round Rock?</summary>
+  <div class="faq-content">
+    Old Settlers Park, Dell Diamond, and Round Rock Multipurpose Complex are key venues.
+  </div>
+</details>
+
+<details>
+  <summary>Who are the Round Rock Express?</summary>
+  <div class="faq-content">
+    The Round Rock Express is a Triple-A minor league baseball team affiliated with the Texas Rangers.
+  </div>
+</details>
+
+<details>
+  <summary>What movies were filmed in Round Rock?</summary>
+  <div class="faq-content">
+    Movies like <em>The Texas Chain Saw Massacre</em> (1974) and <em>The Rookie</em> (2002) were filmed here.
+  </div>
+</details>
+
+<details>
+  <summary>What is the Texas Chainsaw Massacre connection to Round Rock?</summary>
+  <div class="faq-content">
+    Many scenes from the 1974 horror classic were filmed in Round Rock, making it a film landmark.
+  </div>
+</details>
+
+<details>
+  <summary>What schools and universities are in Round Rock?</summary>
+  <div class="faq-content">
+    Round Rock is served by Round Rock ISD and is home to Texas State University Round Rock Campus and Austin Community College.
+  </div>
+</details>
+
+<details>
+  <summary>What is the cost of living in Round Rock?</summary>
+  <div class="faq-content">
+    Round Rock’s cost of living is slightly below the national average, with affordable housing compared to Austin.
+  </div>
+</details>
+
+<details>
+  <summary>What is the median home price in Round Rock?</summary>
+  <div class="faq-content">
+    The median home value is around $350,000, depending on the neighborhood.
+  </div>
+</details>
+
+<details>
+  <summary>What is the average household size in Round Rock?</summary>
+  <div class="faq-content">
+    The average household size is about 2.87 people.
+  </div>
+</details>
+
+<details>
+  <summary>What is the median age of Round Rock residents?</summary>
+  <div class="faq-content">
+    The median age in Round Rock is 32 years old, making it a young and family-friendly city.
+  </div>
+</details>
+
+<details>
+  <summary>What is the racial and ethnic makeup of Round Rock?</summary>
+  <div class="faq-content">
+    Round Rock is diverse, with significant White, Hispanic, African American, and Asian populations.
+  </div>
+</details>
+
+<details>
+  <summary>What are Round Rock’s sister cities?</summary>
+  <div class="faq-content">
+    Round Rock’s sister cities are Lake Macquarie, Australia, and Sabinas Hidalgo, Mexico.
+  </div>
+</details>
+
+<details>
+  <summary>Does Round Rock have public transportation?</summary>
+  <div class="faq-content">
+    Capital Metro provides limited bus service, but most residents rely on cars.
+  </div>
+</details>
+
+<details>
+  <summary>What hospitals and healthcare facilities are in Round Rock?</summary>
+  <div class="faq-content">
+    Major providers include Baylor Scott & White Medical Center and Ascension Seton Williamson.
+  </div>
+</details>
+
+<details>
+  <summary>What parks and recreation options are available in Round Rock?</summary>
+  <div class="faq-content">
+    Old Settlers Park, Brushy Creek Regional Trail, and the Rock’N River Waterpark are popular spots.
+  </div>
+</details>
+
+<details>
+  <summary>What notable people are from Round Rock?</summary>
+  <div class="faq-content">
+    Notables include sports figures, musicians, and entrepreneurs connected to Central Texas.
+  </div>
+</details>
+
+<details>
+  <summary>What major highways connect Round Rock to nearby cities?</summary>
+  <div class="faq-content">
+    I-35, SH-45, and SH-130 connect Round Rock to Austin, Georgetown, and beyond.
+  </div>
+</details>
+
+<details>
+  <summary>Is Round Rock a good place to live for families?</summary>
+  <div class="faq-content">
+    Yes, Round Rock is known for excellent schools, safe neighborhoods, and family-friendly amenities.
+  </div>
+</details>
+
+</section>
+
+
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-white py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <!-- Contact Us -->
+        <div>
+          <h3 class="text-lg font-semibold mb-4">Contact Us</h3>
+  
+ 
+
+        </div>
+        <!-- Important Links -->
+        <div>
+          <h3 class="text-lg font-semibold mb-4">Important Links</h3>
+ 
+        </div>
+        <!-- Social Media -->
+   
+
+      </div>
+      <div class="mt-8 text-center">
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Smooth scrolling for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+          behavior: 'smooth'
+        });
+      });
+    });
+  </script>
+</body>
+</html>

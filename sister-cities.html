@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="description" content="Round Rock, Texas.">
+    
+    <meta name="keywords" content="Round Rock, Texas">
+
+    <meta name="robots" content="index, follow">
+      <link rel="icon" href="logo.png" type="image/x-icon">
+<title>Round Rock, Texas.</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        .bg-custom {
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+        }
+        .heading h1 {
+            color: #000000;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+            background: #f0f0f0;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+        .intro p {
+            color: #333;
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .sub-section {
+            background: #f9f9f9;
+            border-radius: 8px;
+            padding: 15px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+        .sub-section h3 {
+            color: #2a5298;
+            text-align: center;
+        }
+        .sub-section p {
+            color: #666;
+        }
+        .footer {
+            color: #e0e0e0;
+        }
+        .footer a {
+            transition: color 0.3s ease;
+        }
+        .footer a:hover {
+            color: #ffffff;
+        }
+        .map-embed iframe {
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            width: 1100px;
+            height: 450px;
+        }
+        .toc {
+            background: #f0f0f0;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+        .toc ul {
+            list-style: none;
+            padding: 0;
+        }
+        .toc ul li {
+            margin: 10px 0;
+        }
+        .toc ul li a {
+            text-decoration: none;
+            color: #2a5298;
+            font-weight: bold;
+        }
+        .toc ul li a:hover {
+            text-decoration: underline;
+        }
+        .faq-item {
+            margin: 10px 0;
+        }
+        .faq-question {
+            cursor: pointer;
+            padding: 10px;
+            background: #f0f0f0;
+            border-radius: 5px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .faq-answer {
+            display: none;
+            padding: 10px;
+            background: #ffffff;
+            border-radius: 5px;
+            margin-top: 5px;
+        }
+        .faq-open .faq-answer {
+            display: block;
+        }
+        .upper-menu {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 20px;
+            background: #ffffff;
+        }
+        .brand-name {
+            color: black;
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+        .menu-links {
+            display: flex;
+            align-items: center;
+        }
+        .menu-links a {
+            color: black;
+            margin-left: 15px;
+            text-decoration: none;
+            padding: 5px 10px;
+        }
+        .menu-links a:hover {
+            text-decoration: underline;
+        }
+        .menu-links .contact-btn {
+            background-color: #ffc107;
+            color: white;
+            border: none;
+            padding: 5px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        .menu-links .contact-btn:hover {
+            background-color: #ffca28;
+            text-decoration: none;
+        }
+        .dropdown {
+            position: relative;
+            display: inline-block;
+        }
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            background-color: #f9f9f9;
+            min-width: 160px;
+            box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+            z-index: 1;
+        }
+        .dropdown:hover .dropdown-content {
+            display: block;
+        }
+        .dropdown-content a {
+            color: black;
+            padding: 12px 16px;
+            text-decoration: none;
+            display: block;
+        }
+        .dropdown-content a:hover {
+            background-color: #ddd;
+        }
+        .full-section {
+            width: 100%;
+            padding: 15px;
+            text-align: center;
+        }
+        .banner-container {
+  width: 100%;
+  height: auto;
+  text-align: center;
+}
+
+.banner-image {
+  width: 100%;
+  height: auto;
+  max-height: 400px; /* Adjust the height as needed */
+  object-fit: cover; /* Ensures the image covers the area */
+}
+
+    </style>
+
+</head>
+<body class="bg-gray-100 text-gray-900 smooth-scroll">
+  <!-- Navbar (Non-Sticky) -->
+   <div class="upper-menu">
+    <div class="brand-name">
+    </div>
+    <div class="menu-links">
+        <a href="index.html">Home</a>
+        <a href="zipcodes.html">Zipcodes</a>
+   <a href="weather.html">Weather</a>
+        <a href="history.html">History</a>
+        <a href="geography.html">Geography</a>
+        <a href="demographics.html">Demographics</a>
+   <a href="economy.html">Economy</a>
+        <a href="sports.html">Sports</a>
+         <a href="media.html">Media</a>
+   <a href="infrastructuer.html">Infrastructuer</a>
+        <a href="sister-cities.html">Sister Cities</a>
+        <div class="dropdown">
+            <a href="notablepeople.html" class="dropbtn">Notable People</a>
+    
+        </div>
+    </div>
+</div>
+
+
+
+
+
+  <!-- Hero Section -->
+       <section id="home" class="bg-cover bg-center h-96" style="background-image: url('')">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-white bg-black bg-opacity-50 p-4 rounded-lg">
+<h1 class="text-3xl sm:text-4xl md:text-5xl font-bold mb-3">Sister Cities</h1>
+      
+    </div>
+  </section>
+ <section style="display: flex; justify-content: center; align-items: center;  background: #f9f9f9;">
+  <img src="roundrockhistory.png" alt="Round Rock Texas Banner" 
+       style="max-width: 100%; height: 300; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.2);">
+</section>
+
+
+  <section id="introduction" class="py-20 bg-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+
+<p class="text-gray-800 mb-4">Round Rock maintains sister city partnerships that promote cultural exchange, mutual understanding, and community-to-community collaboration across borders. These relationships allow the city to build international friendships while sharing knowledge in education, business, and culture.</p>
+
+</div>
+
+</section>
+
+
+
+      <!-- Content with Images Section -->
+  <section id="content-images" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="w-full p-6">
+  <h3 class="text-2xl font-semibold mb-4">Sister Cities of Round Rock</h3>
+
+<h4 class="text-xl font-semibold mb-2">Lake Macquarie, New South Wales, Australia (1985)</h4>
+<p class="text-gray-800 mb-4">Round Rock’s first sister city partnership was established in 1985 with Lake Macquarie, a coastal community located in New South Wales, Australia. Both cities share similarities in being rapidly growing suburban communities near larger metropolitan hubs—Lake Macquarie near Newcastle and Sydney, and Round Rock near Austin.</p>
+<p class="text-gray-800 mb-4">This connection was created to encourage student exchange programs, cultural sharing, and community engagement, helping residents of both cities learn from one another’s experiences in areas such as education, environmental conservation, and local governance.</p>
+
+<h4 class="text-xl font-semibold mb-2">Sabinas Hidalgo, Nuevo León, Mexico (1991)</h4>
+<p class="text-gray-800 mb-4">In 1991, Round Rock added a second sister city—Sabinas Hidalgo, Nuevo León, Mexico. Located north of Monterrey, Sabinas Hidalgo is known for its ranching heritage, agriculture, and rich cultural traditions.</p>
+<p class="text-gray-800 mb-4">The partnership reflects Round Rock’s commitment to strengthening cross-border relationships, recognizing the cultural and economic ties between Texas and Mexico. Through this connection, Round Rock and Sabinas Hidalgo have celebrated cultural festivals, municipal exchanges, and educational initiatives that highlight their shared values of community, family, and growth.</p>
+
+<h3 class="text-2xl font-semibold mb-4">Purpose of Sister City Relationships</h3>
+<p class="text-gray-800 mb-4">These partnerships are not just symbolic—they provide opportunities for:</p>
+<p class="text-gray-800 mb-4"><strong>Educational Exchanges:</strong> Encouraging students to learn about global cultures.</p>
+<p class="text-gray-800 mb-4"><strong>Cultural Programs:</strong> Celebrating art, music, sports, and heritage together.</p>
+<p class="text-gray-800 mb-4"><strong>Municipal Collaboration:</strong> Sharing strategies on urban growth, public services, and community development.</p>
+
+<p class="text-gray-800 mb-4">By maintaining these sister city ties, Round Rock continues to foster international goodwill and collaboration, showcasing its dedication to being a globally connected community.</p>
+
+
+  
+        </div>
+      
+      </div>
+
+      
+
+</div>
+</section>
+
+  <!-- FAQs Section -->
+  <section id="faqs" class="py-20 bg-gray-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="space-y-6">
+ <!-- FAQs for Auto Detailing Services in Killeen, Texas -->
+<section class="faq-section space-y-4">
+<details>
+  <summary>What is Round Rock, Texas known for?</summary>
+  <div class="faq-content">
+    Round Rock is known for being the headquarters of Dell Technologies, its thriving economy, sports facilities, and the famous Round Rock Donuts.
+  </div>
+</details>
+
+<details>
+  <summary>Where is Round Rock located?</summary>
+  <div class="faq-content">
+    Round Rock is in Central Texas, about 15 miles north of downtown Austin.
+  </div>
+</details>
+
+<details>
+  <summary>How far is Round Rock from Austin?</summary>
+  <div class="faq-content">
+    Round Rock is approximately a 20–25 minute drive from Austin, depending on traffic.
+  </div>
+</details>
+
+<details>
+  <summary>What are the main zip codes in Round Rock?</summary>
+  <div class="faq-content">
+    Key Round Rock zip codes include 78664, 78665, 78680, 78681, 78682, and 78683.
+  </div>
+</details>
+
+<details>
+  <summary>What is the population of Round Rock?</summary>
+  <div class="faq-content">
+    As of 2022 estimates, Round Rock has a population of about 126,000 residents.
+  </div>
+</details>
+
+<details>
+  <summary>What type of climate does Round Rock have?</summary>
+  <div class="faq-content">
+    Round Rock has a humid subtropical climate with hot summers and mild winters.
+  </div>
+</details>
+
+<details>
+  <summary>What is the best time to visit Round Rock?</summary>
+  <div class="faq-content">
+    Spring (March–May) and fall (September–November) are the most comfortable times to visit.
+  </div>
+</details>
+
+<details>
+  <summary>Why is Round Rock called “Round Rock”?</summary>
+  <div class="faq-content">
+    The city was named after a large, round rock in Brushy Creek that served as a landmark for early settlers.
+  </div>
+</details>
+
+<details>
+  <summary>When was Round Rock founded?</summary>
+  <div class="faq-content">
+    Round Rock was established in 1851 and was originally called Brushy Creek.
+  </div>
+</details>
+
+<details>
+  <summary>What industries drive Round Rock’s economy?</summary>
+  <div class="faq-content">
+    Key industries include technology, manufacturing, healthcare, retail, and education.
+  </div>
+</details>
+
+<details>
+  <summary>Is Dell headquartered in Round Rock?</summary>
+  <div class="faq-content">
+    Yes, Dell Technologies has its global headquarters in Round Rock, employing thousands locally.
+  </div>
+</details>
+
+<details>
+  <summary>What are the largest shopping centers in Round Rock?</summary>
+  <div class="faq-content">
+    Popular centers include Round Rock Premium Outlets and La Frontera shopping district.
+  </div>
+</details>
+
+<details>
+  <summary>Why is Round Rock called the “Sports Capital of Texas”?</summary>
+  <div class="faq-content">
+    Round Rock has world-class sports facilities, including baseball, soccer, cricket, disc golf, and more.
+  </div>
+</details>
+
+<details>
+  <summary>What sports facilities are available in Round Rock?</summary>
+  <div class="faq-content">
+    Old Settlers Park, Dell Diamond, and Round Rock Multipurpose Complex are key venues.
+  </div>
+</details>
+
+<details>
+  <summary>Who are the Round Rock Express?</summary>
+  <div class="faq-content">
+    The Round Rock Express is a Triple-A minor league baseball team affiliated with the Texas Rangers.
+  </div>
+</details>
+
+<details>
+  <summary>What movies were filmed in Round Rock?</summary>
+  <div class="faq-content">
+    Movies like <em>The Texas Chain Saw Massacre</em> (1974) and <em>The Rookie</em> (2002) were filmed here.
+  </div>
+</details>
+
+<details>
+  <summary>What is the Texas Chainsaw Massacre connection to Round Rock?</summary>
+  <div class="faq-content">
+    Many scenes from the 1974 horror classic were filmed in Round Rock, making it a film landmark.
+  </div>
+</details>
+
+<details>
+  <summary>What schools and universities are in Round Rock?</summary>
+  <div class="faq-content">
+    Round Rock is served by Round Rock ISD and is home to Texas State University Round Rock Campus and Austin Community College.
+  </div>
+</details>
+
+<details>
+  <summary>What is the cost of living in Round Rock?</summary>
+  <div class="faq-content">
+    Round Rock’s cost of living is slightly below the national average, with affordable housing compared to Austin.
+  </div>
+</details>
+
+<details>
+  <summary>What is the median home price in Round Rock?</summary>
+  <div class="faq-content">
+    The median home value is around $350,000, depending on the neighborhood.
+  </div>
+</details>
+
+<details>
+  <summary>What is the average household size in Round Rock?</summary>
+  <div class="faq-content">
+    The average household size is about 2.87 people.
+  </div>
+</details>
+
+<details>
+  <summary>What is the median age of Round Rock residents?</summary>
+  <div class="faq-content">
+    The median age in Round Rock is 32 years old, making it a young and family-friendly city.
+  </div>
+</details>
+
+<details>
+  <summary>What is the racial and ethnic makeup of Round Rock?</summary>
+  <div class="faq-content">
+    Round Rock is diverse, with significant White, Hispanic, African American, and Asian populations.
+  </div>
+</details>
+
+<details>
+  <summary>What are Round Rock’s sister cities?</summary>
+  <div class="faq-content">
+    Round Rock’s sister cities are Lake Macquarie, Australia, and Sabinas Hidalgo, Mexico.
+  </div>
+</details>
+
+<details>
+  <summary>Does Round Rock have public transportation?</summary>
+  <div class="faq-content">
+    Capital Metro provides limited bus service, but most residents rely on cars.
+  </div>
+</details>
+
+<details>
+  <summary>What hospitals and healthcare facilities are in Round Rock?</summary>
+  <div class="faq-content">
+    Major providers include Baylor Scott & White Medical Center and Ascension Seton Williamson.
+  </div>
+</details>
+
+<details>
+  <summary>What parks and recreation options are available in Round Rock?</summary>
+  <div class="faq-content">
+    Old Settlers Park, Brushy Creek Regional Trail, and the Rock’N River Waterpark are popular spots.
+  </div>
+</details>
+
+<details>
+  <summary>What notable people are from Round Rock?</summary>
+  <div class="faq-content">
+    Notables include sports figures, musicians, and entrepreneurs connected to Central Texas.
+  </div>
+</details>
+
+<details>
+  <summary>What major highways connect Round Rock to nearby cities?</summary>
+  <div class="faq-content">
+    I-35, SH-45, and SH-130 connect Round Rock to Austin, Georgetown, and beyond.
+  </div>
+</details>
+
+<details>
+  <summary>Is Round Rock a good place to live for families?</summary>
+  <div class="faq-content">
+    Yes, Round Rock is known for excellent schools, safe neighborhoods, and family-friendly amenities.
+  </div>
+</details>
+
+</section>
+
+
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-white py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <!-- Contact Us -->
+        <div>
+          <h3 class="text-lg font-semibold mb-4">Contact Us</h3>
+  
+ 
+
+        </div>
+        <!-- Important Links -->
+        <div>
+          <h3 class="text-lg font-semibold mb-4">Important Links</h3>
+ 
+        </div>
+        <!-- Social Media -->
+   
+
+      </div>
+      <div class="mt-8 text-center">
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Smooth scrolling for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+          behavior: 'smooth'
+        });
+      });
+    });
+  </script>
+</body>
+</html>
